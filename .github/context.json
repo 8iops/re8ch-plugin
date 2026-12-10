@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "product": "Re8ch plugin",
+  "role": "plugin",
+  "summary": "Connects Cursor, Gemini CLI, Codex and other MCP clients to the tools authorized for a signed-in RE8CH organization over OAuth-protected MCP.",
+  "audience": ["engineers", "customers", "agents"],
+  "surfaces": {"pages": null, "wiki": false},
+  "related": [
+    {"repo": "8iops/agent-gitops", "relation": "8i product and delivery of the tools behind this plugin"},
+    {"repo": "8iops/stalwart-agent-tools", "relation": "mail and calendar tools exposed through MCP"},
+    {"repo": "8iops/.github", "relation": "organization profile and context workflow"}
+  ],
+  "feeds": {"mergedPulls": true, "releases": true}
+}

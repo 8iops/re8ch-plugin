@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "re8ch",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Use tenant-scoped RE8CH infrastructure and application tools through OAuth-protected MCP.",
   "author": {
     "name": "Reachieve LLC",

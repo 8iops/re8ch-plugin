@@ -32,7 +32,7 @@ RE8CH service.
 - Gemini CLI: install with
   `gemini extensions install https://github.com/8iops/re8ch-plugin`.
 - Other MCP clients: connect to
-  `https://tools.service.re8ch.com/tenant/mcp` and complete OAuth sign-in.
+  `https://tools.service.re8ch.com/tenant-native/mcp` and complete OAuth sign-in.
 
 ## Authentication and authorization
 

@@ -4,7 +4,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-MCP_URL = "https://tools.service.re8ch.com/tenant/mcp"
+MCP_URL = "https://tools.service.re8ch.com/tenant-native/mcp"
 
 
 def load(name: str) -> dict:

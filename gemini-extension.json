@@ -5,7 +5,7 @@
   "contextFileName": "GEMINI.md",
   "mcpServers": {
     "re8ch": {
-      "httpUrl": "https://tools.service.re8ch.com/tenant/mcp"
+      "httpUrl": "https://tools.service.re8ch.com/tenant-native/mcp"
     }
   }
 }

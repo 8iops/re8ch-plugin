@@ -3,7 +3,7 @@
   "mcpServers": {
     "re8ch": {
       "type": "streamable-http",
-      "url": "https://tools.service.re8ch.com/tenant/mcp"
+      "url": "https://tools.service.re8ch.com/tenant-native/mcp"
     }
   }
 }

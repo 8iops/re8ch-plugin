@@ -15,6 +15,8 @@ Connects Cursor, Gemini CLI, Codex and other MCP clients to the tools authorized
 | [8iops/stalwart-agent-tools](https://github.com/8iops/stalwart-agent-tools) | mail and calendar tools exposed through MCP |
 | [8iops/.github](https://github.com/8iops/.github) | organization profile and context workflow |
 
+Merged pull requests in the last 7 days: **3**.
+
 <!-- 8iops-context:end -->
 
 Re8ch connects supported AI clients to the tools authorized for the signed-in
